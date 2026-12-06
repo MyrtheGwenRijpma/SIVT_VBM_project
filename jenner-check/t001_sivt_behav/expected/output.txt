@@ -1,0 +1,402 @@
+                                      inspect data and generate M(SD) for table 1                                      1
+                                                                                    16:40 Sunday, December 6, 2026
+
+                                                  The MEANS Procedure
+
+               Variable                 N            Mean         Std Dev         Minimum         Maximum
+               ------------------------------------------------------------------------------------------
+               AgeAtDC_2               40      65.3000000       6.0603799      55.0000000      75.0000000
+               Educ                    40      15.9500000       2.5715405      12.0000000      20.0000000
+               MMSETot                 40      23.0000000       4.1324234      18.0000000      30.0000000
+               cdr_plus_cc_ftld        40       1.5000000       0.9473309       0.0000000       2.5000000
+               cdr_plus_cc_ftld_sob    40       3.5000000       1.9315199       0.0000000       6.0000000
+               SIVT_Total              40      31.0000000       8.0128103      20.0000000      46.0000000
+               BNT_corr_2              40      11.0000000       2.5819889       7.0000000      14.0000000
+               ------------------------------------------------------------------------------------------
+
+                                      inspect data and generate M(SD) for table 1                                      2
+                                                                                    16:40 Sunday, December 6, 2026
+
+----------------------------------------------------- DxPrim=BVFTD -----------------------------------------------------
+
+                                                  The MEANS Procedure
+
+               Variable                 N            Mean         Std Dev         Minimum         Maximum
+               ------------------------------------------------------------------------------------------
+               AgeAtDC_2               10      64.7000000       6.9928535      55.0000000      75.0000000
+               Educ                    10      16.1000000       2.6012817      12.0000000      20.0000000
+               MMSETot                 10      21.0000000       2.4494897      18.0000000      24.0000000
+               CDRTot                  10       1.0000000       0.4082483       0.5000000       1.5000000
+               BoxScore                10       3.5000000       1.2247449       2.0000000       5.0000000
+               cdr_plus_cc_ftld        10       1.5000000       0.0000000       1.5000000       1.5000000
+               cdr_plus_cc_ftld_sob    10       3.5000000       0.4082483       3.0000000       4.0000000
+               SIVT_Total              10      27.0000000       4.0824829      21.0000000      34.0000000
+               BNT_corr_2              10       9.0000000       2.1081851       7.0000000      11.0000000
+               ------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------- DxPrim=NFVPPA -----------------------------------------------------
+
+               Variable                 N            Mean         Std Dev         Minimum         Maximum
+               ------------------------------------------------------------------------------------------
+               AgeAtDC_2               10      65.5000000       5.9860950      58.0000000      73.0000000
+               Educ                    10      16.2000000       2.6583203      12.0000000      20.0000000
+               MMSETot                 10      20.7000000       2.6267851      18.0000000      24.0000000
+               CDRTot                  10       0.9500000       0.4377975       0.5000000       1.5000000
+               BoxScore                10       4.3500000       1.3133926       3.0000000       6.0000000
+               cdr_plus_cc_ftld        10       2.5000000       0.0000000       2.5000000       2.5000000
+               cdr_plus_cc_ftld_sob    10       5.4500000       0.4377975       5.0000000       6.0000000
+               SIVT_Total              10      26.0000000       4.0824829      20.0000000      33.0000000
+               BNT_corr_2              10      11.0000000       2.1081851       9.0000000      13.0000000
+               ------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------- DxPrim=NORMAL -----------------------------------------------------
+
+               Variable                 N            Mean         Std Dev         Minimum         Maximum
+               ------------------------------------------------------------------------------------------
+               AgeAtDC_2               10      68.0000000       5.4772256      61.0000000      75.0000000
+               Educ                    10      15.8000000       2.6583203      12.0000000      20.0000000
+               MMSETot                 10      29.0000000       0.8164966      28.0000000      30.0000000
+               CDRTot                  10       0.5000000       0.4082483       0.0000000       1.0000000
+               BoxScore                10       1.5000000       1.2247449       0.0000000       3.0000000
+               cdr_plus_cc_ftld        10       0.0000000       0.0000000       0.0000000       0.0000000
+               cdr_plus_cc_ftld_sob    10       0.5000000       0.4082483       0.0000000       1.0000000
+               SIVT_Total              10      43.0000000       2.4494897      40.0000000      46.0000000
+               BNT_corr_2              10      14.0000000       0.0000000      14.0000000      14.0000000
+               ------------------------------------------------------------------------------------------
+
+
+----------------------------------------------------- DxPrim=SVPPA -----------------------------------------------------
+
+               Variable                 N            Mean         Std Dev         Minimum         Maximum
+               ------------------------------------------------------------------------------------------
+               AgeAtDC_2               10      63.0000000       5.4772256      56.0000000      70.0000000
+               Educ                    10      15.7000000       2.7507575      12.0000000      20.0000000
+               MMSETot                 10      21.3000000       2.6267851      18.0000000      24.0000000
+               CDRTot                  10       1.0500000       0.4377975       0.5000000       1.5000000
+               BoxScore                10       4.1500000       1.3133926       2.5000000       5.5000000
+               cdr_plus_cc_ftld        10       2.0000000       0.0000000       2.0000000       2.0000000
+               cdr_plus_cc_ftld_sob    10       4.5500000       0.4377975       4.0000000       5.0000000
+               SIVT_Total              10      28.0000000       4.8304589      20.0000000      34.0000000
+               BNT_corr_2              10      10.0000000       2.1081851       8.0000000      12.0000000
+               ------------------------------------------------------------------------------------------
+
+                                      inspect data and generate M(SD) for table 1                                      3
+                                                                                    16:40 Sunday, December 6, 2026
+
+----------------------------------------------------- DxPrim=BVFTD -----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              Gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   2          10      100.00            10       100.00
+                                      inspect data and generate M(SD) for table 1                                      4
+                                                                                    16:40 Sunday, December 6, 2026
+
+---------------------------------------------------- DxPrim=NFVPPA -----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              Gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   2          10      100.00            10       100.00
+                                      inspect data and generate M(SD) for table 1                                      5
+                                                                                    16:40 Sunday, December 6, 2026
+
+---------------------------------------------------- DxPrim=NORMAL -----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              Gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   1          10      100.00            10       100.00
+                                      inspect data and generate M(SD) for table 1                                      6
+                                                                                    16:40 Sunday, December 6, 2026
+
+----------------------------------------------------- DxPrim=SVPPA -----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              Gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   1          10      100.00            10       100.00
+                              check for sig group differences for demographics for table 1                             7
+                                                                                    16:40 Sunday, December 6, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                     Class       Levels  Values                   
+                                     --------  --------  -------------------------
+                                     DxPrim           4  BVFTD NFVPPA NORMAL SVPPA
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                   The GLM Procedure
+                                             Dependent Variable: AgeAtDC_2                       
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   3      129.800000    43.266667      1.20    0.3252
+                       Error                  36     1302.600000    36.183333                    
+                       Corrected Total        39     1432.400000                                 
+
+                                                 Overall Noncentrality        
+
+                                         Min Var Unbiased Estimate  0.388     
+                                         Low MSE Estimate           0.3652    
+                                         95% Confidence Limits      (0,12.267)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.09       
+                                         Omega-Square           0.01       
+                                         95% Confidence Limits  (0.00,0.23)
+
+                                     R-Square  Coeff Var  Root MSE  AgeAtDC_2 Mean
+                                     --------  ---------  --------  --------------
+                                     0.090617   9.211728  6.015258        65.30000
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            DxPrim           3  129.8000000   43.2666667      1.20    0.3252
+
+                                                Noncentrality Parameter              
+
+                                                                95% Confidence Limits
+                                             Min Var                                 
+                                            Unbiased   Low MSE                       
+                                  Source    Estimate  Estimate                       
+                                  --------  --------  --------  ----------  ---------
+                                  DxPrim       0.388     0.365        0.00       12.3
+
+                                             Total Variation Accounted For               
+
+                                                                        Conservative
+                                                                    95% Confidence Limits
+                                         Semipartial   Semipartial                       
+                               Source     Eta-Square  Omega-Square                       
+                               --------  -----------  ------------  ----------  ---------
+                               DxPrim         0.0906        0.0145      0.0000     0.2347
+
+                                            Partial Variation Accounted For             
+
+                                                                   95% Confidence Limits
+                                            Partial       Partial                       
+                               Source    Eta-Square  Omega-Square                       
+                               --------  ----------  ------------  ----------  ---------
+                               DxPrim        0.0906        0.0145      0.0000     0.2347
+
+                                                Least Squares Means          
+                                      Adjustment for Multiple Comparisons: Dunnett
+
+                                                            H0:LSMean=Control
+                                                 AgeAtDC_2                   
+                                      DxPrim        LSMEAN           Pr > |t|
+                                      --------  ----------  -----------------
+                                      BVFTD     64.7000000             0.4774
+                                      NFVPPA    65.5000000             0.6775
+                                      NORMAL    68.0000000                   
+                                      SVPPA     63.0000000             0.1716
+
+                              check for sig group differences for demographics for table 1                             8
+                                                                                    16:40 Sunday, December 6, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                     Class       Levels  Values                   
+                                     --------  --------  -------------------------
+                                     DxPrim           4  BVFTD NFVPPA NORMAL SVPPA
+                                     Gender           2  1 2                      
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                   The GLM Procedure
+                                              Dependent Variable: MMSETot                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   3     483.2526716  161.0842239     23.14    <.0001
+                       Error                  35     182.7473284    5.2213522                    
+                       Corrected Total        38     666.0000000                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  83.264         
+                                       Low MSE Estimate           78.218         
+                                       95% Confidence Limits      (40.935,154.82)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.73       
+                                         Omega-Square           0.69       
+                                         95% Confidence Limits  (0.51,0.79)
+
+                                      R-Square  Coeff Var  Root MSE  MMSETot Mean
+                                      --------  ---------  --------  ------------
+                                      0.725605   9.934904  2.285028      23.00000
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           DxPrim            2  259.8210529  129.9105265     24.88    <.0001
+                           AgeAtDC_2         1    1.4526716    1.4526716      0.28    0.6012
+                           Gender            0    0.0000000    0.0000000                    
+
+                                                Noncentrality Parameter               
+
+                                                                 95% Confidence Limits
+                                              Min Var                                 
+                                             Unbiased   Low MSE                       
+                                  Source     Estimate  Estimate                       
+                                  ---------  --------  --------  ----------  ---------
+                                  DxPrim         44.9      42.2        19.1       90.8
+                                  AgeAtDC_2    -0.738    -0.693        0.00       6.07
+
+                                             Total Variation Accounted For               
+
+                                                                        Conservative
+                                                                    95% Confidence Limits
+                                         Semipartial   Semipartial                       
+                              Source      Eta-Square  Omega-Square                       
+                              ---------  -----------  ------------  ----------  ---------
+                              DxPrim          0.3901        0.3715      0.1291     0.5511
+                              AgeAtDC_2       0.0022       -0.0056      0.0000     0.1016
+
+                                            Partial Variation Accounted For              
+
+                                                                    95% Confidence Limits
+                                             Partial       Partial                       
+                               Source     Eta-Square  Omega-Square                       
+                               ---------  ----------  ------------  ----------  ---------
+                               DxPrim         0.5871        0.5442      0.3228     0.6941
+                               AgeAtDC_2      0.0079       -0.0184      0.0000     0.1317
+
+                                       Least Squares Means     
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                              MMSETot    LSMEAN
+                                   DxPrim      LSMEAN    Number
+                                   --------  --------  --------
+                                   BVFTD      Non-est         1
+                                   NFVPPA     Non-est         2
+                                   NORMAL     Non-est         3
+                                   SVPPA      Non-est         4
+
+                                         Least Squares Means for effect DxPrim      
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                              Dependent Variable: MMSETot           
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     0.9885                    
+                                    2           0.9885                              
+                                    3                                         <.0001
+                                    4                               <.0001          
+
+                              check for sig group differences for demographics for table 1                             9
+                                                                                    16:40 Sunday, December 6, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                     Class       Levels  Values                   
+                                     --------  --------  -------------------------
+                                     DxPrim           4  BVFTD NFVPPA NORMAL SVPPA
+                                     Gender           2  1 2                      
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                   The GLM Procedure
+                                        Dependent Variable: cdr_plus_cc_ftld_sob                 
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   3     139.1471614   46.3823871    191.65    <.0001
+                       Error                  35       6.3528386    0.1815097                    
+                       Corrected Total        38     145.5000000                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  718.8          
+                                       Low MSE Estimate           675.24         
+                                       95% Confidence Limits      (434.59,1181.2)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.96       
+                                         Omega-Square           0.95       
+                                         95% Confidence Limits  (0.92,0.97)
+
+                                R-Square  Coeff Var  Root MSE  cdr_plus_cc_ftld_sob Mean
+                                --------  ---------  --------  -------------------------
+                                0.956338   12.17256  0.426040                   3.500000
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           DxPrim            2  96.39974042  48.19987021    265.55    <.0001
+                           AgeAtDC_2         1   0.09716145   0.09716145      0.54    0.4693
+                           Gender            0   0.00000000   0.00000000                    
+
+                                                Noncentrality Parameter               
+
+                                                                 95% Confidence Limits
+                                              Min Var                                 
+                                             Unbiased   Low MSE                       
+                                  Source     Estimate  Estimate                       
+                                  ---------  --------  --------  ----------  ---------
+                                  DxPrim          499       469         298        825
+                                  AgeAtDC_2    -0.495    -0.465        0.00       7.23
+
+                                             Total Variation Accounted For               
+
+                                                                        Conservative
+                                                                    95% Confidence Limits
+                                         Semipartial   Semipartial                       
+                              Source      Eta-Square  Omega-Square                       
+                              ---------  -----------  ------------  ----------  ---------
+                              DxPrim          0.6625        0.6592      0.4447     0.7582
+                              AgeAtDC_2       0.0007       -0.0006      0.0000     0.0753
+
+                                            Partial Variation Accounted For              
+
+                                                                    95% Confidence Limits
+                                             Partial       Partial                       
+                               Source     Eta-Square  Omega-Square                       
+                               ---------  ----------  ------------  ----------  ---------
+                               DxPrim         0.9382        0.9297      0.8818     0.9538
+                               AgeAtDC_2      0.0151       -0.0118      0.0000     0.1530
+
+                                             Least Squares Means           
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                             cdr_plus_cc_ftld_sob    LSMEAN
+                                   DxPrim                  LSMEAN    Number
+                                   --------  --------------------  --------
+                                   BVFTD                  Non-est         1
+                                   NFVPPA                 Non-est         2
+                                   NORMAL                 Non-est         3
+                                   SVPPA                  Non-est         4
+
+                                         Least Squares Means for effect DxPrim      
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                        Dependent Variable: cdr_plus_cc_ftld_sob    
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     <.0001                    
+                                    2           <.0001                              
+                                    3                                         <.0001
+                                    4                               <.0001          
+
