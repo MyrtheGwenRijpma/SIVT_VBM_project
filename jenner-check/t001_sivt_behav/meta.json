@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sivt_behav",
+  "source_file": "09-17-2022_SIVT_behav.sas",
+  "source_blob_sha": "6a3aa27fb2eeff1513f4ebd9c19911bf8cb1dd5f",
+  "source_commit": "9c9cdfb3bc768a2253c5ba176a72cd11a45d13bf",
+  "notes": "descriptives (PROC MEANS/FREQ) and three of the group-difference PROC GLM models, on a 40-row stand-in for the study's xlsx; the LIBNAME/PROC IMPORT lines are replaced by the sample data in autoexec.sas"
+}

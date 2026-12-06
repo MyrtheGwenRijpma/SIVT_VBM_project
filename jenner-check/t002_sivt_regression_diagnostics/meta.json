@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sivt_regression_diagnostics",
+  "source_file": "09-17-2022_SIVT_regression_diagnostics.sas",
+  "source_blob_sha": "094e6d3cf60d4b75cc07465f1dd4f4b584b6800a",
+  "source_commit": "9c9cdfb3bc768a2253c5ba176a72cd11a45d13bf",
+  "notes": "the Cook's D / leverage section (PROC REG output, DATA step, PROC SGPLOT, PROC PRINT) on a 40-row stand-in for the study's xlsx; the LIBNAME/PROC IMPORT lines are replaced by the sample data in autoexec.sas"
+}

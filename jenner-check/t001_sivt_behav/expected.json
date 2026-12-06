@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-06T16:40:45.708985Z",
+  "_captured_run_id": "r_7f899ba6d9de49dd843560b0939f36df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA SIVT.STRUCT",
+    "NOTE: The data set SIVT.STRUCT has 40 observations and 12 variables.",
+    "NOTE: DATA elapsed:",
+    "NOTE: PROC GLM data=SIVT.STRUCT"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
